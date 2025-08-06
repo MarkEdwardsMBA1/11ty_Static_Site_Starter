@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title or "11ty Starter Template" }}</title>
+    <meta name="description" content="{{ description or 'A minimal Eleventy starter with Nunjucks, Tailwind CSS, and PostCSS' }}">
+    <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body class="bg-gray-50 text-gray-900">
+    {% include "partials/header.njk" %}
+    
+    <main>
+        {{ content | safe }}
+    </main>
+    
+    <footer class="bg-gray-800 text-white py-8 mt-12">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <p>&copy; 2024 Built with <a href="https://11ty.dev" class="text-blue-400 hover:text-blue-300">Eleventy</a></p>
+        </div>
+    </footer>
+</body>
+</html>
