@@ -52,7 +52,6 @@ npm run dev
 ├── postcss.config.js          # PostCSS config (Tailwind + Autoprefixer)
 ├── tailwind.config.js         # Tailwind CSS configuration
 ├── package.json               # Dependencies & scripts
-├── CLAUDE.md                  # Development documentation
 ├── .gitignore                 # Git ignore rules
 ├── src/                       # Source files
 │   ├── styles/
